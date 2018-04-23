@@ -16,8 +16,9 @@ apt-get install build-essential libsnmp-dev snmp-mibs-downloader golang-1.7
 ```
 ### Go version Check
 
-which go
-> /usr/bin/go
-go version
-> go version go1.7.4 linux/amd64
+> which go
+```/usr/bin/go```
+> > 
+> go version
+```go version go1.7.4 linux/amd64```
 
