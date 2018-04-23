@@ -8,3 +8,8 @@ deb http://deb.debian.org/debian stretch-updates main contrib non-free
 deb-src http://deb.debian.org/debian stretch-updates main contrib non-free
 deb http://ftp.debian.org/debian stable main contrib non-free
 ```
+### Installing necessary file for building snmp Exporter config Generator
+
+```
+apt-get install build-essential libsnmp-dev snmp-mibs-downloader
+```
