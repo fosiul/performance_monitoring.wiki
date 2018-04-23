@@ -22,3 +22,21 @@ apt-get install build-essential libsnmp-dev snmp-mibs-downloader golang-1.7
 > go version
 ```go version go1.7.4 linux/amd64```
 
+### Set Path for GOROOT,GPPATH - if they are missing
+```
+ export GOROOT=/usr/lib/go
+ export GOPATH=$HOME/go
+ export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
+ echo  $GOPATH
+```
+### Install Git Package
+```
+apt-get install git
+````
+### Down source from Github
+``` 
+go get github.com/prometheus/snmp_exporter/generator
+cd ${GOPATH-$HOME/go}/src/github.com/prometheus/snmp_exporter/generator
+go build
+```
+
